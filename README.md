@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hostel Management System
 
 A simple Expo and React Native project for managing basic college-hostel activities. It is being developed in small, easy-to-understand phases.
@@ -32,3 +33,6 @@ For a browser preview, run `npm run web`.
 ## Configuration safety
 
 Copy `.env.example` to `.env` only when Firebase is configured in Phase 3. Do not commit `.env` or share its values publicly.
+=======
+# Hostel-Management
+>>>>>>> be1aae0ca9cdf71601e6b6806a54fbcb702ac7bd
